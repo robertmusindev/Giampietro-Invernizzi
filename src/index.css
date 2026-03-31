@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-primary: #004aad;
+  --color-primary-dark: #00337a;
+  --color-accent: #ffb703;
+  --color-accent-hover: #fb8500;
+}
+
+html {
+  scroll-behavior: smooth;
+}
